@@ -33,7 +33,12 @@ Check out my [portfolio website](https://teniolazurielolusilas.com/)!✨
 ![Java](https://img.shields.io/badge/Java-FFA5D6?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Ruby](https://img.shields.io/badge/Ruby-FFA5D6?style=for-the-badge&logo=ruby&logoColor=white)
 ![R](https://img.shields.io/badge/R-FFA5D6?style=for-the-badge&logo=r&logoColor=white)
-
+![Clojure](https://img.shields.io/badge/Clojure-FFA5D6?style=for-the-badge&logo=clojure&logoColor=white)
+![Ada](https://img.shields.io/badge/Ada-FFA5D6?style=for-the-badge&logo=ada&logoColor=white)
+![C](https://img.shields.io/badge/C-FFA5D6?style=for-the-badge&logo=c&logoColor=white)
+![Assembly](https://img.shields.io/badge/Assembly-FFA5D6?style=for-the-badge)
+![Swift](https://img.shields.io/badge/Swift-FFA5D6?style=for-the-badge&logo=swift&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-FFA5D6?style=for-the-badge&logo=typescript&logoColor=white)
 
 #### 🧠 AI, Machine Learning & Computer Vision
 ![PyTorch](https://img.shields.io/badge/PyTorch-FFA5D6?style=for-the-badge&logoColor=white)
