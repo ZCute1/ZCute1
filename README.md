@@ -90,6 +90,7 @@ Check out my [portfolio website](https://teniolazurielolusilas.com/)!✨
 [![Vim](https://img.shields.io/badge/Vim-FFA5D6?style=for-the-badge&logo=vim&logoColor=white)](https://www.vim.org/)
 [![Thonny](https://img.shields.io/badge/Thonny-FFA5D6?style=for-the-badge)](https://thonny.org/)
 [![R Studio](https://img.shields.io/badge/RStudio-FFA5D6?style=for-the-badge)](https://www.r-studio.com/)
+![React Native](https://img.shields.io/badge/React%20Native-FFA5D6?style=for-the-badge&logo=react&logoColor=white)
 
 #### ⛮ Skills
 * Network Packet Analysis
