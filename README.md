@@ -57,6 +57,7 @@ Check out my [portfolio website](https://teniolazurielolusilas.com/)!✨
 <!-- ![NumPy](https://img.shields.io/badge/NumPy-FFA5D6?style=flat-square&logo=numpy&logoColor=white) -->
 
 #### 🚀 Deployment & MLOps
+![Supabase](https://img.shields.io/badge/Supabase-FFA5D6?style=for-the-badge&logo=supabase&logoColor=white)
 [![Streamlit](https://img.shields.io/badge/Streamlit-FFA5D6?style=for-the-badge&logo=streamlit&logoColor=white)](https://streamlit.io/)
 [![Docker](https://img.shields.io/badge/Docker-FFA5D6?style=for-the-badge&logo=docker&logoColor=white)](https://www.docker.com/)
 [![Cloudflare Pages](https://img.shields.io/badge/Cloudflare%20Pages-FFA5D6?style=for-the-badge&logo=cloudflarepages&logoColor=white)](https://pages.cloudflare.com/)
@@ -65,6 +66,9 @@ Check out my [portfolio website](https://teniolazurielolusilas.com/)!✨
 #### 🌐 Networking, Cybersecurity & Systems
 [![Cisco Packet Tracer](https://img.shields.io/badge/Cisco%20Packet%20Tracer-FFA5D6?style=for-the-badge&logo=cisco&logoColor=white)](https://www.netacad.com/cisco-packet-tracer)
 [![Wireshark](https://img.shields.io/badge/Wireshark-FFA5D6?style=for-the-badge&logo=wireshark&logoColor=white)](https://www.wireshark.org/)
+![Splunk](https://img.shields.io/badge/Splunk-FFA5D6?style=for-the-badge&logo=splunk&logoColor=white)
+![Snort](https://img.shields.io/badge/Snort-FFA5D6?style=for-the-badge)
+![VirusTotal](https://img.shields.io/badge/VirusTotal-FFA5D6?style=for-the-badge&logo=virustotal&logoColor=white)
 
 #### 👩🏾‍🎨 Computer Graphics, Modelling & Graphic Design
 [![WebGL](https://img.shields.io/badge/WebGL-FFA5D6?style=for-the-badge&logo=webgl&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API)
